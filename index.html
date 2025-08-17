@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>surveform</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>feedback survey form</h1>
+      <form action="">
+        <label for=""> full name </label>
+        <input
+          type="text"
+          name="name"
+          id="name"
+          placeholder="enter your full name"
+          required
+        />
+        <label for="email"> email </label>
+        <input
+          type="email"
+          name="email"
+          id="emil"
+          placeholder="Enter your Gmail"
+          required
+        />
+        <label for="age"> Age</label>
+        <input
+          type="number"
+          name="age"
+          id="age"
+          min="1"
+          max="150"
+          placeholder="Enter your age"
+          required
+        />
+        <label for="feedback">feedback</label>
+        <select name="feedback" id="feedback">
+          <option>select</option>
+          <option>positiv</option>
+          <option>negative</option>
+          <option>good</option>
+        </select>
+        <fieldset>
+          <legend>servoces used</legend>
+          <input
+            type="checkbox"
+            id="servoces"
+            name="servoces"
+            value="servoces 1"
+          />
+          <label for="servoes1"> sevoces1</label>
+          <input
+            type="checkbox"
+            id="servoces2"
+            name="servoces"
+            value="servoces2"
+          />
+          <label for="servoes2">servoes2</label>
+          <input type="checkbox" id="servoes3" name="servoes" value="servoes" />
+          <label for="servoces3">sercoces3</label>
+        </fieldset>
+        <label for="comment">comment</label>
+        <textarea name="comment" id="comment" rows="4"> </textarea>
+        <button type="submit">submit feedback</button>
+      </form>
+    </main>
+  </body>
+</html>
